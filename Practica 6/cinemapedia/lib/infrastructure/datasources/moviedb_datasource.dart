@@ -21,8 +21,15 @@ class MoviedbDatasource extends MoviesDatasource {
         baseUrl: 'https://api.themoviedb.org/3',
         connectTimeout: const Duration(seconds: 15),
         receiveTimeout: const Duration(seconds: 20),
+        headers: Environment.tmdbBearerToken.isEmpty
+            ? null
+            : {
+                'Authorization': 'Bearer ${Environment.tmdbBearerToken}',
+                'Accept': 'application/json',
+              },
         queryParameters: {
-          'api_key': Environment.theMovieDbKey,
+          if (Environment.tmdbBearerToken.isEmpty)
+            'api_key': Environment.theMovieDbKey,
           'language': language,
         },
       ));

@@ -13,9 +13,9 @@ extension GetMovieCollection on Isar {
   IsarCollection<Movie> get movies => this.collection();
 }
 
-const MovieSchema = CollectionSchema(
+final MovieSchema = CollectionSchema(
   name: r'Movie',
-  id: 693552702131689691,
+  id: int.parse('693552702131689691'),
   properties: {
     r'adult': PropertySchema(
       id: 0,

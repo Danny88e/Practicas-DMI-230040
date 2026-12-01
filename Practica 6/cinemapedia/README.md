@@ -278,6 +278,26 @@ main
 
 ---
 
+## 📸 Evidencias de la Aplicación
+
+| Captura | Descripción |
+|:---:|:---|
+| ![Pantalla de inicio](assets/capturas/1.png) | **Inicio de Cinemapedia:** muestra el carrusel de estrenos, el menú, la búsqueda y las secciones *En cines*, *Próximamente* y navegación inferior. |
+| ![Menú lateral](assets/capturas/2.png) | **Menú lateral y configuración:** permite acceder al perfil, cambiar entre películas y series y seleccionar uno de los cinco idiomas disponibles. |
+| ![Inicio en chino](assets/capturas/3.png) | **Interfaz localizada al chino:** evidencia el cambio global de idioma en el carrusel y las listas de contenido. |
+| ![Configuración de series](assets/capturas/4.png) | **Modo de series:** la aplicación adapta la navegación y el contenido mostrado al seleccionar el tipo *Series*. |
+| ![Vista de populares](assets/capturas/5.png) | **Vista de populares:** presenta las películas más populares en una cuadrícula masonry con navegación inferior. |
+
+| Captura | Descripción |
+|:---:|:---|
+| ![Detalle de película](assets/capturas/6.png) | **Detalle de una película:** incluye póster, sinopsis, calificación, fecha de estreno, géneros y reparto principal. |
+| ![Tráiler y similares](assets/capturas/7.png) | **Tráiler y recomendaciones:** muestra el reproductor de YouTube y una sección con películas similares a la selección actual. |
+| ![Detalle ampliado](assets/capturas/8.png) | **Detalle ampliado:** muestra el encabezado de una película seleccionada y mantiene disponibles las acciones de inicio, populares y favoritos. |
+| ![Búsqueda](assets/capturas/9.png) | **Búsqueda en tiempo real:** permite escribir el nombre de una película y consultar sugerencias con póster, descripción y calificación. |
+| ![Interfaz en árabe](assets/capturas/10.png) | **Interfaz localizada al árabe:** demuestra la adaptación de textos y contenido a otro idioma mediante el menú de configuración. |
+
+---
+
 ## 👨‍💻 Autor
 
 **Luis Daniel Suarez Escamilla**  

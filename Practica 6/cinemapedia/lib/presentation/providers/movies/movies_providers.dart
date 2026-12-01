@@ -1,4 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter/foundation.dart';
+import 'package:dio/dio.dart';
 
 import 'package:cinemapedia/domain/entities/movie.dart';
 import 'package:cinemapedia/presentation/providers/movies/movies_repository_provider.dart';
@@ -52,8 +54,12 @@ class MoviesNotifier extends StateNotifier<List<Movie>> {
       final List<Movie> movies = await fetchMoreMovies(page: nextPage);
       currentPage = nextPage;
       if (mounted) state = [...state, ...movies];
-    } catch (_) {
-      // Completa la carga inicial incluso ante error de red
+    } on DioException catch (error) {
+      debugPrint(
+        'Movie request failed (HTTP ${error.response?.statusCode ?? 'no response'}, ${error.type.name}).',
+      );
+    } catch (error) {
+      debugPrint('Could not parse movie response (${error.runtimeType}).');
     } finally {
       isLoading = false;
       if (mounted) {
