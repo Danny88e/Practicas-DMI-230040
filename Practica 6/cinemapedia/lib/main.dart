@@ -9,13 +9,12 @@ import 'package:cinemapedia/presentation/providers/language/language_provider.da
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  // dotenv puede fallar si el asset .env no fue empaquetado (aapt omite
-  // dotfiles por defecto). Con try/catch la app arranca igual y
-  // Environment.theMovieDbKey usa su clave de respaldo.
+  // La app puede iniciar sin .env; las solicitudes a TMDB requieren una clave
+  // configurada localmente o mediante el entorno de build.
   try {
     await dotenv.load(fileName: '.env');
   } catch (e) {
-    debugPrint('WARN: no se pudo cargar .env ($e); usando clave de respaldo');
+    debugPrint('WARN: no se pudo cargar .env ($e); TMDB no está configurado');
   }
   final prefs = await SharedPreferences.getInstance();
 

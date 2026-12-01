@@ -39,12 +39,14 @@ jobs:
 
       - name: Create .env file with API Key
         working-directory: "Practica 6/cinemapedia"
+        env:
+          THE_MOVIEDB_KEY: ${{ secrets.THE_MOVIEDB_KEY }}
         run: |
-          if [ -n "${{ secrets.THE_MOVIEDB_KEY }}" ]; then
-            echo "THE_MOVIEDB_KEY=${{ secrets.THE_MOVIEDB_KEY }}" > .env
-          else
-            echo "THE_MOVIEDB_KEY=b2c554c00057161b9a11707ef0cb115e" > .env
+          if [ -z "$THE_MOVIEDB_KEY" ]; then
+            echo "Required GitHub Actions secret THE_MOVIEDB_KEY is not configured." >&2
+            exit 1
           fi
+          printf 'THE_MOVIEDB_KEY=%s\n' "$THE_MOVIEDB_KEY" > .env
 
       - name: Get Dependencies
         working-directory: "Practica 6/cinemapedia"
