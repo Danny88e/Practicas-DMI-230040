@@ -31,8 +31,10 @@ class SideMenu extends ConsumerWidget {
               Image.asset(
                 'assets/logos/Cinemapedia_logo.png',
                 height: 48,
-                errorBuilder: (context, error, stackTrace) =>
-                    Icon(Icons.movie_creation_outlined, color: colors.onPrimary, size: 48),
+                errorBuilder: (context, error, stackTrace) => Icon(
+                    Icons.movie_creation_outlined,
+                    color: colors.onPrimary,
+                    size: 48),
               ),
               const SizedBox(height: 8),
               Text(
@@ -86,8 +88,8 @@ class SideMenu extends ConsumerWidget {
         // Subsección: Contenido (Películas / Series)
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Row(
                 children: [
@@ -101,10 +103,12 @@ class SideMenu extends ConsumerWidget {
                     contentType == 'movie'
                         ? AppLocalizations.get('movies', currentLang)
                         : AppLocalizations.get('series', currentLang),
-                    style: textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w600),
+                    style: textTheme.bodyMedium
+                        ?.copyWith(fontWeight: FontWeight.w600),
                   ),
                 ],
               ),
+              const SizedBox(height: 8),
               SegmentedButton<String>(
                 segments: [
                   ButtonSegment<String>(
@@ -120,7 +124,9 @@ class SideMenu extends ConsumerWidget {
                 ],
                 selected: {contentType},
                 onSelectionChanged: (Set<String> newSelection) {
-                  ref.read(contentTypeProvider.notifier).setContentType(newSelection.first);
+                  ref
+                      .read(contentTypeProvider.notifier)
+                      .setContentType(newSelection.first);
                 },
               ),
             ],
@@ -159,9 +165,12 @@ class SideMenu extends ConsumerWidget {
             trailing: isSelected
                 ? Icon(Icons.check_circle, color: colors.primary)
                 : null,
-            tileColor: isSelected ? colors.primaryContainer.withOpacity(0.3) : null,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
-            contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 0),
+            tileColor:
+                isSelected ? colors.primaryContainer.withOpacity(0.3) : null,
+            shape:
+                RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+            contentPadding:
+                const EdgeInsets.symmetric(horizontal: 16, vertical: 0),
             onTap: () {
               ref.read(languageProvider.notifier).setLanguage(lang['code']!);
               Navigator.of(context).pop(); // Cierra el Drawer
@@ -183,4 +192,3 @@ class SideMenu extends ConsumerWidget {
     );
   }
 }
-
