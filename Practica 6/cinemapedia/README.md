@@ -1,3 +1,5 @@
+[Abrir en Appetize](https://appetize.io/app/b_rf2gdygnre3q24nepji2a5cj3u)
+
 # 🎬 Cinemapedia 230040 — Práctica 6
 
 **Estudiante:** Luis Daniel Suarez Escamilla  
