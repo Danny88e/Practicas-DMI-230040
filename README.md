@@ -1,6 +1,6 @@
 # Repositorio de Prácticas de DMI
 
-[**Visualizar la infografía en GitHub Pages**](https://danny88e.github.io/Practicas-DMI-230040/Infografia/lanzar-flutter.html)
+[**Visualizar la infografía en GitHub Pages**](https://danny88e.github.io/Practicas-DMI-230040/Infografia/lanzar-flutter.html) · [**Leer el README de la infografía**](Infografia/README.md)
 
 **Ingeniería en Desarrollo y Gestión de Software**  
 *Construyendo aplicaciones móviles multiplataforma con Flutter, desde los primeros widgets hasta aplicaciones interactivas.*
@@ -17,7 +17,7 @@ Cada práctica tiene su propio README con el objetivo, descripción y, cuando co
 
 ## Infografía
 
-La [infografía sobre cómo publicar una aplicación Flutter en las tiendas](Infografia/README.md) explica los pasos compartidos de preparación y las entregas específicas para Android e iOS.
+La infografía explica cómo publicar una aplicación Flutter en las tiendas: desde la preparación de una versión de lanzamiento hasta la firma y revisión, con los pasos compartidos y las entregas específicas para Android e iOS.
 
 ## Información de la materia
 
