@@ -1,5 +1,7 @@
 # Repositorio de Prácticas de DMI
 
+[**Visualizar la infografía en GitHub Pages**](https://danny88e.github.io/Practicas-DMI-230040/Infografia/lanzar-flutter.html)
+
 **Ingeniería en Desarrollo y Gestión de Software**  
 *Construyendo aplicaciones móviles multiplataforma con Flutter, desde los primeros widgets hasta aplicaciones interactivas.*
 
@@ -12,6 +14,10 @@
 Este repositorio reúne las prácticas y evidencias de la materia **Desarrollo Móvil Integral**. Los ejercicios aplican los fundamentos de desarrollo multiplataforma con **Flutter** y **Dart**, desde la revisión de la metodología de evaluación hasta la creación de interfaces con estado, aplicaciones multimedia y catálogos de widgets interactivos.
 
 Cada práctica tiene su propio README con el objetivo, descripción y, cuando corresponde, instrucciones de ejecución y evidencias.
+
+## Infografía
+
+La [infografía sobre cómo publicar una aplicación Flutter en las tiendas](Infografia/README.md) explica los pasos compartidos de preparación y las entregas específicas para Android e iOS.
 
 ## Información de la materia
 
